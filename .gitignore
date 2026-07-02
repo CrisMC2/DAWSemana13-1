@@ -1,0 +1,20 @@
+# Entorno virtual
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Base de datos local
+db.sqlite3
+
+# Evidencias, documentos y herramientas usadas para generarlos (no forman parte del proyecto)
+capturas/
+cors_test/
+tomar_capturas.py
+Guia_Practica_Semana_13.pdf
+Informe_Practica_Semana12*.docx
+~$*.docx
+
+# Configuracion local del editor/agente
+.claude/
